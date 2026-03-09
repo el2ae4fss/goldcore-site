@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>GoldCore - Arquivo VHS</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>📼 GOLDCORE</h1>
+<p>Arquivo recuperado de fita VHS.</p>
+<p>Digite a senha para liberar o áudio.</p>
+
+<input type="password" id="senha" placeholder="Senha">
+
+<br><br>
+
+<button onclick="verificarSenha()">ACESSAR</button>
+
+<p id="erro"></p>
+
+<div id="audioArea">
+
+<h3>Arquivo liberado</h3>
+
+<audio controls>
+<source src="WhatsApp Video 2026-03-09 at 18.03.07.mp4" type="audio/mpeg">
+Seu navegador não suporta áudio.
+</audio>
+
+</div>
+
+</div>
+
+<script>
+
+function verificarSenha(){
+
+let senha = document.getElementById("senha").value;
+
+if(senha == "1742"){
+
+document.getElementById("audioArea").style.display = "block";
+document.getElementById("erro").innerText = "";
+
+}else{
+
+document.getElementById("erro").innerText = "Senha incorreta.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
